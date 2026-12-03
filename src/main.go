@@ -2,20 +2,18 @@ package main
 
 import (
 	"context"
-	"fmt"
 	"log"
 	"os"
 	"os/signal"
 	"syscall"
 	"time"
 
+	"github.com/spf13/pflag"
 	"github.com/wescc-dev/gogo/src/configuration"
 	"github.com/wescc-dev/gogo/src/core"
 	"github.com/wescc-dev/gogo/src/middleware"
 	"github.com/wescc-dev/gogo/src/server"
 	"github.com/wescc-dev/gogo/src/utility"
-
-	"github.com/spf13/pflag"
 )
 
 var cfg = configuration.GetConfiguration()
@@ -33,7 +31,7 @@ func main() {
 
 func startServer() core.Server {
 	log.Println("Starting server...")
-	var svr, err = server.NewServer(
+	var svr, err = server.NewGopherServer(
 		cfg.Title,
 		cfg.HostName,
 		cfg.BindAddress,
@@ -133,14 +131,13 @@ func printConfiguration() {
 	log.Println("Request timeout (sec.):", cfg.RequestTimeoutDuration)
 	log.Println("OS:", cfg.OS)
 	log.Println("Architecture:", cfg.Architecture)
-	log.Println("Number of CPUs:", cfg.NumCpus)
+	log.Println("Number of CPUs:", cfg.CoreCount)
 	log.Println("-------------------------------------")
 }
 
 func printInfo() {
 	log.Println("---------- GoGo Gopher Server --------")
-	log.Println(cfg.Metadata.AppName + "(" + cfg.Metadata.Version + ")")
-	log.Println(cfg.Metadata.Copyright)
-	fmt.Println(cfg.Metadata.License)
+	log.Println(cfg.Metadata.AppName, "("+cfg.Metadata.Version+")")
+	log.Println(cfg.Metadata.Copyright, "("+cfg.Metadata.License+")")
 	log.Println(cfg.Metadata.Link)
 }

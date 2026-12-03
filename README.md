@@ -30,7 +30,7 @@ The source code for GoGo is available at:
 https://github.com/wescc-dev/gogo
 ```
 
-1. Install the latest Go SDK from https://golang.com
+1. Install the latest Go SDK from https://go.dev
 2. Clone the repository to your local machine
 3. Build
 
@@ -200,9 +200,9 @@ SvrInfo  {
     Architecture            string
     NumCpus                 int
     GopherRoot              string
-	GophermapTemplateName   string
-	TemplateFileExtension   string
-	LuaScriptFileExtension  string
+    GophermapTemplateName   string
+    TemplateFileExtension   string
+    LuaScriptFileExtension  string
     ServerSoftwareName      string
     ServerSoftwareVersion   string
     ServerSoftwareCopyright string
