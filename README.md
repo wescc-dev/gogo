@@ -18,7 +18,7 @@ An effective **Gopher server** written in Go by Wes C.
 
 ## LICENSE
 
-GoGo is provided under the MIT License. See the [LICENSE](LICENSE) file including in this repository. 
+GoGo is provided under the MIT License. See the [LICENSE](https://github.com/wescc-dev/gogo?tab=MIT-1-ov-file) file including in this repository. 
 
 ## Build and Run from Source
 
