@@ -29,6 +29,7 @@ type Configuration struct {
 	OS                     string
 	Architecture           string
 	CoreCount              int
+	GoVersion              string
 	Metadata               *Metadata
 }
 
@@ -74,6 +75,7 @@ func GetConfiguration() *Configuration {
 			RequestTimeoutDuration: time.Duration(requestTimeoutSeconds) * time.Second,
 			RequestMaximumBytes:    requestMaximumBytes,
 			OS:                     runtime.GOOS,
+			GoVersion:              runtime.Version(),
 			Architecture:           runtime.GOARCH,
 			CoreCount:              runtime.NumCPU(),
 			Metadata:               m,

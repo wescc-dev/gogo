@@ -132,6 +132,7 @@ func printConfiguration() {
 	log.Println("OS:", cfg.OS)
 	log.Println("Architecture:", cfg.Architecture)
 	log.Println("Number of CPUs:", cfg.CoreCount)
+	log.Println("Go version:", cfg.GoVersion)
 	log.Println("-------------------------------------")
 }
 

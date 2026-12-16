@@ -208,6 +208,7 @@ func (s *gopherServer) GetCurrentServerInfo() core.ServerInfo {
 		ServerSoftwareVersion:   cfg.Metadata.Version,
 		ServerSoftwareCopyright: cfg.Metadata.Copyright,
 		ServerSoftwareLicense:   cfg.Metadata.License,
+		GoVersion:               runtime.Version(),
 	}
 }
 
