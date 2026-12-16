@@ -22,6 +22,7 @@ type ServerInfo struct {
 	ServerSoftwareVersion   string
 	ServerSoftwareCopyright string
 	ServerSoftwareLicense   string
+	GoVersion               string
 }
 
 type IServerInfoProvider interface {
